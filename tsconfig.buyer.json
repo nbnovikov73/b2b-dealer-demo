@@ -1,0 +1,1 @@
+{"extends":"./tsconfig.app.json","include":["src/main.tsx","src/buyer","src/vite-env.d.ts"]}

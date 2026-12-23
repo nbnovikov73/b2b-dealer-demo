@@ -12,3 +12,5 @@ tmp
 openspec
 # Ignore CCCC runtime domain (Ephemeral mode)
 /.cccc/**
+# Demo output
+dist-buyer/
